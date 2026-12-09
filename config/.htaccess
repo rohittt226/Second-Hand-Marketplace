@@ -1,0 +1,2 @@
+# Block direct browser access to configuration files
+Require all denied

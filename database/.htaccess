@@ -1,0 +1,2 @@
+# Block direct browser access to the SQL dump
+Require all denied

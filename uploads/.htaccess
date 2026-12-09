@@ -1,0 +1,21 @@
+# Uploaded files may only be viewed as images - never executed as scripts.
+Options -Indexes -ExecCGI
+
+<FilesMatch "\.(php|php[0-9]?|phtml|phar|pl|py|cgi|sh|asp|aspx|jsp|html?|js)$">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_php.c>
+    php_flag engine off
+</IfModule>
+<IfModule mod_php7.c>
+    php_flag engine off
+</IfModule>
+<IfModule mod_php8.c>
+    php_flag engine off
+</IfModule>
+
+# Only these file types can be served from this folder
+<FilesMatch "^(?!.*\.(jpe?g|png|gif|webp)$).*$">
+    Require all denied
+</FilesMatch>
